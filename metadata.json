@@ -1,0 +1,6 @@
+{
+  "name": "AFour SLP System",
+  "description": "A high-fidelity live supply chain management and professional thermal label printing system with NiceLabel-style template designer, automated print forms, and multi-warehouse packing stations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
